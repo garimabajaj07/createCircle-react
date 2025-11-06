@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.homescreen{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+button{
+    margin: 3px;
+    padding: 5px;
+    cursor: pointer;
+}
+.circle{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    /* background-color: black; */
+    position: absolute;
+}
