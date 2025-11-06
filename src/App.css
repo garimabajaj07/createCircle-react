@@ -9,6 +9,9 @@
     height: 100vh;
     width: 100%;
 }
+.btns{
+    height: 50px;
+}
 button{
     margin: 3px;
     padding: 5px;

@@ -50,10 +50,7 @@ function App() {
         }
 
     }
-    console.log("circle", circle);
-    console.log("undoCircle", undoCircle);
-
-
+  
     return (
         <>
             <Buttons handleReset={handleReset} handleUndo={handleUndo} handleRedo={handleRedo} visibility={visibility} />
